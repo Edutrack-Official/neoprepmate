@@ -71,7 +71,7 @@ export function Planning() {
   return (
     <section id="planning" className="relative overflow-hidden bg-paper pb-24 pt-10 sm:pb-32">
       <div className="wrap">
-        <div className="grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:items-center lg:gap-16">
+        <div className="grid grid-cols-1 gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:items-center lg:gap-16">
           <div>
             <Kicker>01 · Planning</Kicker>
             <h2 className="display mt-6 text-[clamp(2.3rem,5vw,4.3rem)] text-ink">

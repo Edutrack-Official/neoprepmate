@@ -101,7 +101,7 @@ export function Gamify() {
     <section id="gamification" className="relative overflow-hidden bg-paper py-24 sm:py-32">
       <div aria-hidden className="dots-ink pointer-events-none absolute inset-0 opacity-50 [mask-image:radial-gradient(ellipse_at_20%_10%,black,transparent_60%)]" />
       <div className="wrap relative">
-        <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
             <Kicker>Gamification</Kicker>
             <h2 className="display mt-6 max-w-4xl text-[clamp(2.4rem,5.2vw,4.6rem)] text-ink">

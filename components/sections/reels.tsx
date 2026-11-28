@@ -172,7 +172,7 @@ export function Reels() {
         <div className="drift-a absolute -left-40 top-10 h-[40rem] w-[40rem] rounded-full bg-[radial-gradient(circle,#3b6fe0_0%,transparent_62%)] opacity-35" />
         <div className="drift-b absolute -right-40 bottom-0 h-[40rem] w-[40rem] rounded-full bg-[radial-gradient(circle,#f4a51c_0%,transparent_60%)] opacity-25" />
       </div>
-      <div className="wrap relative grid gap-16 lg:grid-cols-[1fr_auto_0.9fr] lg:items-center lg:gap-12">
+      <div className="wrap relative grid grid-cols-1 gap-16 lg:grid-cols-[1fr_auto_0.9fr] lg:items-center lg:gap-12">
         <div>
           <Kicker dark>Study Reels</Kicker>
           <h2 className="display mt-6 text-[clamp(2.4rem,5.2vw,4.6rem)]">
@@ -213,7 +213,7 @@ export function Reels() {
           ].map(([I, t, b], i) => {
             const Icon = I as typeof Sparkles;
             return (
-              <motion.div key={t as string} initial={{ opacity: 0, x: 40 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.9, delay: i * 0.1, ease: EASE }} className="glass flex gap-4 rounded-[1.4rem] p-4">
+              <motion.div key={t as string} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.9, delay: i * 0.1, ease: EASE }} className="glass flex gap-4 rounded-[1.4rem] p-4">
                 <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-marigold/15">
                   <Icon className="h-5 w-5 text-marigold" />
                 </span>

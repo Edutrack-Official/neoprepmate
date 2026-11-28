@@ -59,7 +59,7 @@ export function Hero() {
         <div className="dots absolute inset-0 [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" />
       </div>
 
-      <div className="wrap relative grid min-h-svh items-center gap-14 pb-20 pt-32 lg:grid-cols-[1.08fr_0.92fr] lg:gap-8 lg:pb-16 lg:pt-28">
+      <div className="wrap relative grid grid-cols-1 min-h-svh items-center gap-14 pb-20 pt-32 lg:grid-cols-[1.08fr_0.92fr] lg:gap-8 lg:pb-16 lg:pt-28">
         <motion.div style={wide ? { y: yText, opacity: fade } : undefined} className="relative z-10">
           <h1 className="enter max-w-[40rem] font-display text-[clamp(2.2rem,3.9vw,3.6rem)] font-bold leading-[1.08] tracking-[-0.02em] text-white" style={d(0.05)}>
             One app to plan, test and revise for NEET — with a mentor beside you.
@@ -110,8 +110,8 @@ export function Hero() {
 
         {/* Mentor → Prepared → Achieved */}
         <motion.div style={wide ? { y: yPhone } : undefined} className="relative mx-auto [perspective:1400px]">
-          <motion.div style={{ rotateX: rx, rotateY: ry }} className="enter relative h-[460px] w-[356px] sm:h-[590px] sm:w-[456px] lg:h-[620px] lg:w-[480px]" >
-            <div className="absolute left-0 top-0 origin-top-left scale-[0.74] sm:scale-95 lg:scale-100">
+          <motion.div style={{ rotateX: rx, rotateY: ry }} className="enter relative h-[409px] w-[317px] min-[400px]:h-[459px] min-[400px]:w-[355px] sm:h-[590px] sm:w-[456px] lg:h-[620px] lg:w-[480px]" >
+            <div className="absolute left-0 top-0 origin-top-left scale-[0.66] min-[400px]:scale-[0.74] sm:scale-95 lg:scale-100">
               <Journey />
             </div>
           </motion.div>

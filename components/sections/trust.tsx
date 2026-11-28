@@ -15,7 +15,7 @@ const PROMISES = [
 export function Trust() {
   return (
     <section className="relative overflow-hidden bg-sand py-24 sm:py-32">
-      <div className="wrap grid gap-14 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:gap-20">
+      <div className="wrap grid grid-cols-1 gap-14 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:gap-20">
         <div>
           <Kicker>For parents</Kicker>
           <h2 className="display mt-6 text-[clamp(2.4rem,5.2vw,4.4rem)] text-ink">
@@ -68,7 +68,7 @@ export function Trust() {
               </motion.div>
             </div>
           </motion.div>
-          <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: 0.7, duration: 0.9, ease: EASE }} className="relative -mt-6 ml-6 flex max-w-xs items-center gap-3 rounded-2xl bg-white p-4 shadow-xl">
+          <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.7, duration: 0.9, ease: EASE }} className="relative -mt-6 ml-6 flex max-w-xs items-center gap-3 rounded-2xl bg-white p-4 shadow-xl">
             <HeartHandshake className="h-8 w-8 shrink-0 text-marigold-deep" />
             <p className="text-sm text-ink-soft">
               <span className="font-bold text-ink">&ldquo;My parent will pay&rdquo;</span> — students can send you the plan details, price and GST in one tap.

@@ -56,7 +56,7 @@ export function Bento() {
   return (
     <section className="relative bg-paper pb-24 pt-24 sm:pb-32 sm:pt-32">
       <div className="wrap">
-        <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
             <Kicker>And everything around it</Kicker>
             <h2 className="display mt-6 max-w-4xl text-[clamp(2.4rem,5.4vw,4.6rem)] text-ink">

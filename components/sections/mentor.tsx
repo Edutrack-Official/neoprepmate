@@ -140,7 +140,7 @@ export function Mentor() {
         </div>
 
         {/* Feed + call */}
-        <div className="mt-16 grid gap-5 lg:grid-cols-[1.1fr_0.9fr]">
+        <div className="mt-16 grid grid-cols-1 gap-5 lg:grid-cols-[1.1fr_0.9fr]">
           <Reveal>
             <Feed />
             <p className="mt-2 text-center text-[0.65rem] text-white/30">Illustration · examples of what a mentor sends</p>
@@ -209,7 +209,7 @@ export function Mentor() {
 
         {/* How matching works */}
         <Reveal delay={0.1}>
-          <div className="mt-16 grid gap-6 rounded-[2rem] border border-white/10 bg-white/[0.03] p-6 sm:p-8 lg:grid-cols-[0.8fr_2.2fr] lg:items-center">
+          <div className="mt-16 grid grid-cols-1 gap-6 rounded-[2rem] border border-white/10 bg-white/[0.03] p-6 sm:p-8 lg:grid-cols-[0.8fr_2.2fr] lg:items-center">
             <div>
               <p className="mono text-marigold">How you get your mentor</p>
               <p className="display mt-2 text-3xl">Matched to you, not assigned at random.</p>

@@ -41,7 +41,7 @@ export function Analytics() {
   return (
     <section id="analytics" className="relative overflow-hidden bg-sand py-24 sm:py-32">
       <div className="wrap">
-        <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
             <Kicker>05 · Analytics</Kicker>
             <h2 className="display mt-6 max-w-4xl text-[clamp(2.3rem,5vw,4.3rem)] text-ink">
@@ -72,7 +72,7 @@ export function Analytics() {
           ))}
         </div>
 
-        <div className="mt-3 grid gap-3 lg:grid-cols-[1.2fr_0.8fr]">
+        <div className="mt-3 grid grid-cols-1 gap-3 lg:grid-cols-[1.2fr_0.8fr]">
           <Reveal>
             <div className="h-full rounded-[1.8rem] border border-line bg-white p-6">
               <div className="flex flex-wrap items-center justify-between gap-3">

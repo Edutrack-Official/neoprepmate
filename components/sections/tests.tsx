@@ -66,7 +66,7 @@ export function Tests() {
         <div className="absolute -right-20 bottom-0 h-[30rem] w-[30rem] rounded-full bg-teal-bright/20 blur-[140px]" />
       </div>
       <div className="wrap relative">
-        <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
             <Kicker dark>02 · Tests</Kicker>
             <h2 className="display mt-6 max-w-4xl text-[clamp(2.4rem,5.4vw,4.6rem)]">
@@ -78,7 +78,7 @@ export function Tests() {
           </Reveal>
         </div>
 
-        <div className="mt-14 grid gap-5 lg:grid-cols-[1.1fr_0.9fr]">
+        <div className="mt-14 grid grid-cols-1 gap-5 lg:grid-cols-[1.1fr_0.9fr]">
           <Reveal>
             <div className="glass rounded-[2rem] p-5 sm:p-7">
               <div className="flex flex-wrap items-center justify-between gap-3">

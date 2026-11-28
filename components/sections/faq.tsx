@@ -11,7 +11,7 @@ export function Faq() {
   const [open, setOpen] = useState<number | null>(0);
   return (
     <section id="faq" className="relative bg-paper pb-24 sm:pb-32">
-      <div className="wrap grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+      <div className="wrap grid grid-cols-1 gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
         <div>
           <Kicker>Questions</Kicker>
           <h2 className="display mt-6 text-[clamp(2.4rem,5vw,4.2rem)] text-ink">

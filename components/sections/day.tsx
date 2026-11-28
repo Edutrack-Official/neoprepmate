@@ -72,7 +72,7 @@ export function Day() {
           />
         </div>
 
-        <div className="wrap relative grid w-full items-center gap-6 lg:grid-cols-[1fr_auto_0.15fr] lg:gap-16">
+        <div className="wrap relative grid grid-cols-1 w-full items-center gap-6 lg:grid-cols-[1fr_auto_0.15fr] lg:gap-16">
           <div className="pt-16 lg:pt-0">
             <p className="mono text-marigold">A day with NeoPrepMate</p>
             {/* timeline */}

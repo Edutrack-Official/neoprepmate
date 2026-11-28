@@ -35,7 +35,7 @@ export function Material() {
       <div className="wrap">
         <div className="relative overflow-hidden rounded-[2.5rem] border border-line bg-white p-6 shadow-[0_50px_100px_-60px_rgb(14_94_90/0.5)] sm:p-10 lg:p-14">
           <div aria-hidden className="dots-ink pointer-events-none absolute inset-0 opacity-50 [mask-image:radial-gradient(ellipse_at_85%_20%,black,transparent_60%)]" />
-          <div className="relative grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+          <div className="relative grid grid-cols-1 gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <div>
               <Kicker>Study material</Kicker>
               <h2 className="display mt-6 text-[clamp(2.2rem,4.6vw,4rem)] text-ink">

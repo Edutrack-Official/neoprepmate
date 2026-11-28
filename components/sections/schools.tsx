@@ -87,7 +87,7 @@ export function Schools() {
         <div className="absolute -bottom-40 -left-20 h-[36rem] w-[36rem] rounded-full bg-teal-bright/25 blur-[150px]" />
       </div>
       <div className="wrap relative">
-        <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
           <div>
             <Kicker dark>For schools & coaching centres</Kicker>
             <h2 className="display mt-6 text-[clamp(2.4rem,5.6vw,4.9rem)]">
@@ -101,14 +101,14 @@ export function Schools() {
           </Reveal>
         </div>
 
-        <div className="mt-14 grid gap-5 lg:grid-cols-[1.25fr_0.75fr]">
+        <div className="mt-14 grid grid-cols-1 gap-5 lg:grid-cols-[1.25fr_0.75fr]">
           <Reveal>
             <Dashboard />
             <p className="mt-2 text-center text-[0.65rem] text-white/30">Illustration · numbers are examples</p>
           </Reveal>
           <div className="grid gap-3">
             {STEPS.map((s, i) => (
-              <motion.div key={s.t} initial={{ opacity: 0, x: 40 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.9, delay: i * 0.12, ease: EASE }} className="glass flex gap-4 rounded-[1.6rem] p-5">
+              <motion.div key={s.t} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.9, delay: i * 0.12, ease: EASE }} className="glass flex gap-4 rounded-[1.6rem] p-5">
                 <span className="display grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-marigold text-xl text-ink">{i + 1}</span>
                 <div>
                   <p className="flex items-center gap-2 font-bold text-white">
@@ -139,7 +139,7 @@ export function Schools() {
 
         {/* Platform strip */}
         <Reveal delay={0.1}>
-          <div className="mt-5 grid gap-5 rounded-[2rem] border border-white/10 bg-white/[0.03] p-6 sm:p-8 lg:grid-cols-[1fr_auto] lg:items-center">
+          <div className="mt-5 grid grid-cols-1 gap-5 rounded-[2rem] border border-white/10 bg-white/[0.03] p-6 sm:p-8 lg:grid-cols-[1fr_auto] lg:items-center">
             <div className="flex gap-4">
               <Users className="mt-1 h-7 w-7 shrink-0 text-marigold" />
               <div>

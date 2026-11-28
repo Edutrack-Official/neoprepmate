@@ -57,7 +57,7 @@ export function TryQuestion() {
   return (
     <section id="try" className="relative overflow-hidden bg-paper pb-12 pt-24 sm:pb-16 sm:pt-32">
       <div aria-hidden className="dots-ink pointer-events-none absolute inset-0 [mask-image:linear-gradient(180deg,black,transparent_60%)]" />
-      <div className="wrap relative grid gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-20">
+      <div className="wrap relative grid grid-cols-1 gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-20">
         <div>
           <Kicker>Try it right here</Kicker>
           <h2 className="display mt-6 text-[clamp(2.4rem,5.4vw,4.6rem)] text-ink">

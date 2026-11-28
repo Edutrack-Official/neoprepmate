@@ -55,6 +55,9 @@
   text-transform: uppercase;
 }
 
+/* A grid with no column template gets one shrinkable column, so long one-line text can't push it wider than its parent. */
+.grid:not([class*="grid-cols"]):not([class*="grid-flow-col"]) { grid-template-columns: minmax(0, 1fr); }
+
 html { background: var(--color-night); }
 body {
   background: var(--color-paper);

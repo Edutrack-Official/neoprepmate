@@ -108,7 +108,7 @@ export function Revision() {
         <div className="absolute -right-40 bottom-0 h-[34rem] w-[34rem] rounded-full bg-signal/10 blur-[150px]" />
       </div>
       <div className="wrap relative">
-        <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
             <Kicker>03 · Revision</Kicker>
             <h2 className="display mt-6 max-w-4xl text-[clamp(2.3rem,5vw,4.3rem)]">
