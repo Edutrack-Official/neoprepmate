@@ -55,7 +55,7 @@ const PLANS = [
 
 export function Plans() {
   return (
-    <section id="plans" className="relative overflow-hidden bg-paper py-24 sm:py-32">
+    <section id="plans" className="relative overflow-hidden bg-paper py-20 sm:py-24">
       <div aria-hidden className="dots-ink pointer-events-none absolute inset-0 opacity-50 [mask-image:radial-gradient(ellipse_at_top,black,transparent_60%)]" />
       <div className="wrap relative">
         <div className="mx-auto max-w-3xl text-center">
@@ -68,7 +68,7 @@ export function Plans() {
           </Reveal>
         </div>
 
-        <div className="mt-14 grid gap-5 lg:grid-cols-3 lg:items-stretch">
+        <div className="mt-10 grid gap-5 lg:grid-cols-3 lg:items-stretch">
           {PLANS.map((p, i) => (
             <motion.div
               key={p.name}

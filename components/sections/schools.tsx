@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, Building2, Eye, EyeOff, KeyRound, LineChart, Mail, Users } from "lucide-react";
+import { ArrowUpRight, Building2, KeyRound, LineChart, Mail, Users } from "lucide-react";
 import { WhatsAppIcon } from "@/components/ui/icons";
 import { Counter, EASE, Kicker, Reveal, Words } from "@/components/ui/reveal";
 import { site } from "@/lib/site";
@@ -80,7 +80,7 @@ function Dashboard() {
 export function Schools() {
   const wa = `https://wa.me/${site.company.whatsapp}?text=${encodeURIComponent("Hello NeoTechMate, we'd like a demo of NeoPrepMate for our school / coaching centre.")}`;
   return (
-    <section id="schools" className="grain relative overflow-hidden bg-[#06302d] py-24 text-on-dark sm:py-32">
+    <section id="schools" className="grain relative overflow-hidden bg-[#06302d] py-20 text-on-dark sm:py-24">
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <div className="dots absolute inset-0 opacity-50" />
         <div className="absolute -right-40 -top-40 h-[44rem] w-[44rem] rounded-full bg-marigold/20 blur-[150px]" />
@@ -101,7 +101,7 @@ export function Schools() {
           </Reveal>
         </div>
 
-        <div className="mt-14 grid grid-cols-1 gap-5 lg:grid-cols-[1.25fr_0.75fr]">
+        <div className="mt-10 grid grid-cols-1 gap-5 lg:grid-cols-[1.25fr_0.75fr]">
           <Reveal>
             <Dashboard />
             <p className="mt-2 text-center text-[0.65rem] text-white/30">Illustration · numbers are examples</p>
@@ -118,22 +118,6 @@ export function Schools() {
                 </div>
               </motion.div>
             ))}
-            <Reveal delay={0.35}>
-              <div className="grid grid-cols-2 gap-3 text-sm">
-                <div className="rounded-[1.4rem] bg-white/5 p-4">
-                  <p className="flex items-center gap-2 font-bold text-white">
-                    <Eye className="h-4 w-4 text-teal-bright" /> You see
-                  </p>
-                  <p className="mt-2 text-on-dark-muted">Test & mock scores · practice time · hard chapters</p>
-                </div>
-                <div className="rounded-[1.4rem] bg-white/5 p-4">
-                  <p className="flex items-center gap-2 font-bold text-white">
-                    <EyeOff className="h-4 w-4 text-marigold" /> You don&apos;t
-                  </p>
-                  <p className="mt-2 text-on-dark-muted">Students&apos; doubt chats, reports or downloads</p>
-                </div>
-              </div>
-            </Reveal>
           </div>
         </div>
 

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowUpRight, Bell, Camera, Check, ClipboardCheck, FolderHeart, MessageCircleQuestion, NotebookPen, Send, Sparkles } from "lucide-react";
+import { ArrowUpRight, Bell, Check, ClipboardCheck, MessageCircleQuestion, NotebookPen, Send, Sparkles } from "lucide-react";
 import { EASE, Kicker, Reveal, Words } from "@/components/ui/reveal";
 import { site } from "@/lib/site";
 import { cn } from "@/lib/utils";
@@ -22,19 +22,6 @@ const FEED = [
 ];
 
 const STATUSES = ["Requested", "Being made", "Added"] as const;
-
-const DOES = [
-  { icon: NotebookPen, t: "Notes made for you", b: "Pick a chapter, name the topic that confuses you, and get notes explained your way." },
-  { icon: ClipboardCheck, t: "Tests made for you", b: "Choose the chapters, 5 to 180 questions, and the difficulty. A test built for you alone." },
-  { icon: Camera, t: "Doubts, answered by an expert", b: "Type it or snap a photo. Get a worked answer in seconds, and an expert whenever you need more." },
-  { icon: FolderHeart, t: "All in one place", b: "Notes land in Learn, tests land in Tests, and you're told the moment they're ready." },
-];
-
-const STEPS = [
-  { n: "1", t: "Ask in a minute", b: "One short form: subject, chapter, and anything the expert should know." },
-  { n: "2", t: "Our experts make it", b: "Watch it go from Requested to Being made. No back-and-forth needed." },
-  { n: "3", t: "It's ready for you", b: "You get a notification, and it's waiting in your app to open and study." },
-];
 
 function Feed() {
   const [n, setN] = useState(2);
@@ -155,7 +142,7 @@ function Request() {
 
 export function MadeForYou() {
   return (
-    <section id="made-for-you" className="grain relative overflow-hidden bg-[#05211f] py-24 text-on-dark sm:py-36">
+    <section id="made-for-you" className="grain relative overflow-hidden bg-[#05211f] py-20 text-on-dark sm:py-28">
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <div className="dots absolute inset-0 opacity-50" />
         <div className="drift-a absolute -left-40 -top-40 h-[50rem] w-[50rem] rounded-full bg-[radial-gradient(circle,#14a394_0%,transparent_62%)] opacity-40" />
@@ -165,7 +152,7 @@ export function MadeForYou() {
       <div className="wrap relative">
         <div className="mx-auto max-w-4xl text-center">
           <Kicker dark className="justify-center">
-            05 · Made for you
+            Made for you
           </Kicker>
           <h2 className="display mt-6 text-[clamp(2.6rem,6.4vw,5.6rem)]">
             <Words text="Help made for you. Aimed at your weak spots." hot={["you.", "weak", "spots."]} />
@@ -187,7 +174,7 @@ export function MadeForYou() {
           </Reveal>
         </div>
 
-        <div className="mt-16 grid grid-cols-1 gap-5 lg:grid-cols-[1.1fr_0.9fr]">
+        <div className="mt-12 grid grid-cols-1 gap-5 lg:grid-cols-[1.1fr_0.9fr]">
           <Reveal>
             <Feed />
             <p className="mt-2 text-center text-[0.65rem] text-white/30">Illustration · examples of what students receive</p>
@@ -219,50 +206,6 @@ export function MadeForYou() {
           </div>
         </div>
 
-        <div className="mt-20">
-          <Reveal>
-            <h3 className="display text-center text-[clamp(1.9rem,3.6vw,3rem)]">
-              Everything that&apos;s <span className="gold-text">made for you</span>
-            </h3>
-          </Reveal>
-          <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {DOES.map((d, i) => (
-              <motion.div
-                key={d.t}
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "0px 0px -40px 0px" }}
-                transition={{ duration: 0.9, delay: (i % 4) * 0.07, ease: EASE }}
-                whileHover={{ y: -6 }}
-                className={cn("group rounded-[1.6rem] border p-5 transition-colors", i < 2 ? "border-marigold/50 bg-marigold/10" : "border-white/10 bg-white/[0.04] hover:border-white/25")}
-              >
-                <span className={cn("grid h-11 w-11 place-items-center rounded-xl", i < 2 ? "bg-marigold text-ink" : "bg-white/10 text-marigold")}>
-                  <d.icon className="h-5 w-5" />
-                </span>
-                <p className="mt-4 font-bold text-white">{d.t}</p>
-                <p className="mt-1 text-sm leading-relaxed text-on-dark-muted">{d.b}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-
-        <Reveal delay={0.1}>
-          <div className="mt-16 grid grid-cols-1 gap-6 rounded-[2rem] border border-white/10 bg-white/[0.03] p-6 sm:p-8 lg:grid-cols-[0.8fr_2.2fr] lg:items-center">
-            <div>
-              <p className="mono text-marigold">How it works</p>
-              <p className="display mt-2 text-3xl">Ask. We make it. You ace it.</p>
-            </div>
-            <div className="grid gap-3 sm:grid-cols-3">
-              {STEPS.map((m) => (
-                <div key={m.n} className="relative rounded-2xl bg-white/5 p-5">
-                  <span className="display text-4xl text-marigold">{m.n}</span>
-                  <p className="mt-2 font-bold text-white">{m.t}</p>
-                  <p className="mt-1 text-sm text-on-dark-muted">{m.b}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </Reveal>
       </div>
     </section>
   );

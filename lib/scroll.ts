@@ -73,7 +73,16 @@ function glide(lenis: Lenis, el: HTMLElement | null) {
 }
 
 /** Smooth-scroll to a section by id ("top" scrolls to the very top). Returns false when it is not on this page. */
+/** Fired with a tab index to open that tab of the "Inside the app" section. */
+export const TOUR_EVENT = "npm:tour";
+/** Old section anchors that now live as tabs of "Inside the app". */
+const TOUR_TABS: Record<string, number> = { planning: 0, reels: 2, tests: 3, analytics: 3, revision: 4 };
+
 export function scrollToId(id: string): boolean {
+  if (id in TOUR_TABS && document.getElementById("app")) {
+    window.dispatchEvent(new CustomEvent(TOUR_EVENT, { detail: TOUR_TABS[id] }));
+    id = "app";
+  }
   const el = id === "top" ? null : document.getElementById(id);
   if (id !== "top" && !el) return false;
 

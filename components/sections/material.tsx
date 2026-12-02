@@ -31,13 +31,13 @@ export function Material() {
   const ch = CHAPTERS[i];
 
   return (
-    <section id="learn" className="relative bg-paper pb-24">
+    <section id="learn" className="relative z-20 -mt-10 rounded-t-[2.5rem] bg-paper pb-20 pt-16 sm:rounded-t-[3.5rem] sm:pt-20">
       <div className="wrap">
         <div className="relative overflow-hidden rounded-[2.5rem] border border-line bg-white p-6 shadow-[0_50px_100px_-60px_rgb(14_94_90/0.5)] sm:p-10 lg:p-14">
           <div aria-hidden className="dots-ink pointer-events-none absolute inset-0 opacity-50 [mask-image:radial-gradient(ellipse_at_85%_20%,black,transparent_60%)]" />
           <div className="relative grid grid-cols-1 gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <div>
-              <Kicker>01 · Learn</Kicker>
+              <Kicker>Learn</Kicker>
               <h2 className="display mt-6 text-[clamp(2.2rem,4.6vw,4rem)] text-ink">
                 <Words text="Videos and material for every chapter. All ready for you." hot={["every", "chapter."]} tone="teal" />
               </h2>
