@@ -68,10 +68,9 @@ export function Hero() {
               e.preventDefault();
               scrollToId("learn");
             }}
-            className="enter mb-6 inline-flex items-center gap-2 rounded-full border border-marigold/40 bg-marigold/10 py-1.5 pl-1.5 pr-4 text-sm font-semibold text-white backdrop-blur transition-colors hover:bg-marigold/20"
+            className="enter mb-6 inline-flex items-center gap-2 rounded-full border border-marigold/40 bg-marigold/10 py-1.5 pl-4 pr-4 text-sm font-semibold text-white backdrop-blur transition-colors hover:bg-marigold/20"
             style={d(0)}
           >
-            <span className="rounded-full bg-marigold px-2.5 py-0.5 text-xs font-bold text-ink">New</span>
             Videos and study material for every chapter
             <ArrowUpRight className="h-4 w-4 text-marigold" />
           </a>

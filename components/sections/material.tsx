@@ -43,7 +43,7 @@ export function Material() {
               </h2>
               <Reveal delay={0.1}>
                 <p className="mt-6 max-w-lg text-lg leading-relaxed text-ink-soft">
-                  Every chapter of Physics, Chemistry and Biology now comes with its own video lessons and study material. No hunting for notes or the right video: the moment a chapter is in your plan, everything you need to master it is right there.
+                  Every chapter of Physics, Chemistry and Biology comes with its own video lessons and study material. No hunting for notes or the right video: the moment a chapter is in your plan, everything you need to master it is right there.
                 </p>
               </Reveal>
               <Reveal delay={0.2}>
