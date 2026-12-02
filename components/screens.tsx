@@ -207,7 +207,7 @@ export function ReelScreen() {
   );
 }
 
-/** Doubt: photo in, worked AI answer out, teacher behind it. */
+/** Doubt: photo in, worked AI answer out, an expert behind it. */
 export function DoubtScreen() {
   const steps = ["Use v² = u² + 2as.", "Here u = 0, a = 10 m/s², s = 20 m.", "v² = 2 × 10 × 20 = 400", "So v = 20 m/s."];
   const [n, setN] = useState(0);
@@ -245,7 +245,7 @@ export function DoubtScreen() {
         <p className="text-[9.5px] text-ink-soft">Did it help?</p>
         <div className="mt-1 flex gap-1.5">
           <span className="rounded-full bg-good px-3 py-1 text-[9.5px] font-bold text-white">Yes</span>
-          <span className="rounded-full border border-line bg-white px-3 py-1 text-[9.5px] font-bold text-ink">Ask a teacher</span>
+          <span className="rounded-full border border-line bg-white px-3 py-1 text-[9.5px] font-bold text-ink">Ask an expert</span>
         </div>
       </motion.div>
       <div className="absolute inset-x-3 bottom-5 flex items-center gap-2 rounded-2xl border border-line bg-white p-2">
@@ -258,7 +258,7 @@ export function DoubtScreen() {
   );
 }
 
-/** Revise: Oops zone, Blur zone, flashcards. */
+/** Revise: Oops zone, Blur zone, bookmarks. */
 export function ReviseScreen() {
   return (
     <div className="relative h-full bg-paper">
@@ -287,20 +287,16 @@ export function ReviseScreen() {
         </div>
         <p className="text-[9.5px] leading-snug text-ink-soft">Right, but slow or unsure. Two quick right answers clear it.</p>
       </div>
-      <div className="relative mx-3 mt-2 h-[22%]">
-        {[2, 1, 0].map((k) => (
-          <motion.div
-            key={k}
-            className="absolute inset-0 rounded-2xl bg-violet p-3 text-white shadow-lg"
-            style={{ zIndex: 3 - k }}
-            animate={{ y: k * 7, scale: 1 - k * 0.04, rotate: k === 0 ? [0, -2, 0] : 0 }}
-            transition={{ rotate: { duration: 3, repeat: Infinity } }}
-          >
-            <p className="font-mono text-[7.5px] uppercase tracking-[0.18em] text-white/70">Flashcards · 9 due today</p>
-            <p className="mt-1.5 text-[12px] font-bold leading-snug">Site of the light reaction in photosynthesis?</p>
-            <p className="mt-2 text-[9px] text-white/70">Tap to turn</p>
-          </motion.div>
-        ))}
+      <div className="mx-3 mt-2 rounded-2xl border border-line bg-white p-3">
+        <div className="flex items-center justify-between">
+          <p className="display text-[15px] text-teal">Bookmarks</p>
+          <span className="display text-[20px] text-teal">9</span>
+        </div>
+        <p className="text-[9.5px] leading-snug text-ink-soft">Questions you saved, with your own notes.</p>
+      </div>
+      <div className="mx-3 mt-2 flex items-center gap-2 rounded-2xl bg-[#dff3e8] p-3">
+        <span className="display text-[20px] text-good">31</span>
+        <p className="text-[9.5px] font-bold leading-snug text-good">mistakes cleared this month. Keep going!</p>
       </div>
       <TabBar active={3} />
     </div>

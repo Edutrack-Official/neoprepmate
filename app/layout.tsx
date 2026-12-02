@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: title, template: `%s — ${site.name}` },
   description: site.description,
-  keywords: ["NEET preparation app", "NEET mock test", "NEET daily practice", "NEET coaching app", "NEET doubt solving", "NEET mentor", "Class 11 NEET", "Class 12 NEET", "NEET repeater"],
+  keywords: ["NEET preparation app", "NEET mock test", "NEET daily practice", "NEET coaching app", "NEET doubt solving", "NEET video lectures", "NEET study material", "Class 11 NEET", "Class 12 NEET", "NEET repeater"],
   openGraph: { title, description: site.description, siteName: site.name, locale: "en_IN", type: "website", images: ["/img/og.png"] },
   icons: { icon: "/icon.svg" },
 };

@@ -171,7 +171,7 @@ export function TryQuestion() {
                       <RotateCcw className="h-4 w-4" /> Again
                     </button>
                     <a href={site.signUp} className="inline-flex items-center gap-2 rounded-xl bg-marigold px-5 py-3 text-sm font-bold text-ink">
-                      Get {40} a day free <ArrowRight className="h-4 w-4" />
+                      Practise free, every day <ArrowRight className="h-4 w-4" />
                     </a>
                   </div>
                 ) : (

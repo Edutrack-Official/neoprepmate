@@ -2,16 +2,17 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, useMotionValue, useScroll, useSpring, useTransform } from "framer-motion";
-import { ArrowUpRight, BarChart3, Building2, CalendarCheck, ClipboardCheck, RefreshCcw, UserRound } from "lucide-react";
+import { ArrowUpRight, BarChart3, Building2, CalendarCheck, CirclePlay, ClipboardCheck, RefreshCcw, Sparkles } from "lucide-react";
 import { Journey } from "@/components/journey";
 import { site } from "@/lib/site";
 import { scrollToId } from "@/lib/scroll";
 
 const PILLARS = [
+  { id: "learn", label: "Learn", icon: CirclePlay },
   { id: "planning", label: "Planning", icon: CalendarCheck },
   { id: "tests", label: "Tests", icon: ClipboardCheck },
   { id: "revision", label: "Revision", icon: RefreshCcw },
-  { id: "mentoring", label: "Mentoring", icon: UserRound },
+  { id: "made-for-you", label: "Made for you", icon: Sparkles },
   { id: "analytics", label: "Analytics", icon: BarChart3 },
 ];
 
@@ -61,8 +62,21 @@ export function Hero() {
 
       <div className="wrap relative grid grid-cols-1 min-h-svh items-center gap-14 pb-20 pt-32 lg:grid-cols-[1.08fr_0.92fr] lg:gap-8 lg:pb-16 lg:pt-28">
         <motion.div style={wide ? { y: yText, opacity: fade } : undefined} className="relative z-10">
+          <a
+            href="#learn"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToId("learn");
+            }}
+            className="enter mb-6 inline-flex items-center gap-2 rounded-full border border-marigold/40 bg-marigold/10 py-1.5 pl-1.5 pr-4 text-sm font-semibold text-white backdrop-blur transition-colors hover:bg-marigold/20"
+            style={d(0)}
+          >
+            <span className="rounded-full bg-marigold px-2.5 py-0.5 text-xs font-bold text-ink">New</span>
+            Videos and study material for every chapter
+            <ArrowUpRight className="h-4 w-4 text-marigold" />
+          </a>
           <h1 className="enter max-w-[40rem] font-display text-[clamp(2.2rem,3.9vw,3.6rem)] font-bold leading-[1.08] tracking-[-0.02em] text-white" style={d(0.05)}>
-            One app to plan, test and revise for NEET — with a mentor beside you.
+            Learn every chapter, practise every day, and walk into NEET ready.
           </h1>
 
 
@@ -76,10 +90,10 @@ export function Hero() {
                     scrollToId(p.id);
                   }}
                   className={`group inline-flex items-center gap-2 rounded-full border px-3.5 py-2 text-sm font-semibold backdrop-blur transition-colors ${
-                    p.id === "mentoring" ? "border-marigold bg-marigold text-ink" : "border-white/12 bg-white/[0.06] text-white hover:border-marigold/60 hover:bg-white/10"
+                    p.id === "learn" ? "border-marigold bg-marigold text-ink" : "border-white/12 bg-white/[0.06] text-white hover:border-marigold/60 hover:bg-white/10"
                   }`}
                 >
-                  <p.icon className={`h-4 w-4 ${p.id === "mentoring" ? "text-ink" : "text-marigold"}`} /> {p.label}
+                  <p.icon className={`h-4 w-4 ${p.id === "learn" ? "text-ink" : "text-marigold"}`} /> {p.label}
                 </a>
               </li>
             ))}
@@ -105,10 +119,10 @@ export function Hero() {
             </a>
           </div>
 
-          <p className="enter mt-6 text-sm text-on-dark-muted" style={d(0.75)}>Free to start · Study material for every chapter · Physics, Chemistry & Biology · Class 11, 12 & repeaters</p>
+          <p className="enter mt-6 text-sm text-on-dark-muted" style={d(0.75)}>Free to start · Physics, Chemistry & Biology · Class 11, 12 & repeaters</p>
         </motion.div>
 
-        {/* Mentor → Prepared → Achieved */}
+        {/* Learn → Prepared → Achieved */}
         <motion.div style={wide ? { y: yPhone } : undefined} className="relative mx-auto [perspective:1400px]">
           <motion.div style={{ rotateX: rx, rotateY: ry }} className="enter relative h-[409px] w-[317px] min-[400px]:h-[459px] min-[400px]:w-[355px] sm:h-[590px] sm:w-[456px] lg:h-[620px] lg:w-[480px]" >
             <div className="absolute left-0 top-0 origin-top-left scale-[0.66] min-[400px]:scale-[0.74] sm:scale-95 lg:scale-100">

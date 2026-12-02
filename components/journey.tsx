@@ -2,17 +2,17 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Check, ClipboardCheck, Mic, NotebookPen, Trophy, Video } from "lucide-react";
+import { Check, NotebookPen, Play, Trophy, Video } from "lucide-react";
 import { EASE } from "@/components/ui/reveal";
 import { cn } from "@/lib/utils";
 
 /**
- * The hero story: Mentor → Prepared → Achieved.
+ * The hero story: Learn → Prepared → Achieved.
  * Three cards light up in turn along a glowing path, then the loop restarts.
  * Fixed 480×560 stage; scaled down on small screens by the parent.
  */
 
-const STAGES = ["Mentor", "Prepared", "Achieved"] as const;
+const STAGES = ["Learn", "Prepared", "Achieved"] as const;
 
 function Badge({ n, label, on }: { n: number; label: string; on: boolean }) {
   return (
@@ -81,41 +81,36 @@ export function Journey() {
         <motion.path d="M380 452 C380 500, 350 520, 312 530" fill="none" stroke="#f4a51c" strokeWidth="3.5" strokeLinecap="round" initial={{ pathLength: 0 }} animate={{ pathLength: lit(2) ? 1 : 0 }} transition={{ duration: 0.8, ease: EASE }} style={{ filter: "drop-shadow(0 0 6px #f4a51c)" }} />
       </svg>
 
-      {/* 01 Mentor */}
+      {/* 01 Learn */}
       <Card on={lit(0)} className="left-0 top-4 w-[19rem]">
         <Badge n={1} label={STAGES[0]} on={lit(0)} />
         <div className="relative mt-2 h-28 overflow-hidden rounded-2xl bg-gradient-to-br from-[#127a70] to-[#063f3b]">
           <div className="dots absolute inset-0 opacity-60" />
-          <div className="absolute left-4 top-1/2 flex -translate-y-1/2 items-center gap-3 pr-16">
-            <span className="relative grid h-16 w-16 place-items-center rounded-full bg-marigold text-2xl font-extrabold text-ink">
-              <span className="font-display">MS</span>
+          <div className="absolute left-4 top-1/2 flex -translate-y-1/2 items-center gap-3 pr-4">
+            <span className="relative grid h-14 w-14 place-items-center rounded-full bg-marigold text-ink">
+              <Play className="ml-0.5 h-6 w-6 fill-current" />
               <motion.span className="absolute -inset-1 rounded-full border-2 border-marigold" animate={{ scale: [1, 1.18, 1], opacity: [0.9, 0, 0.9] }} transition={{ duration: 1.6, repeat: Infinity }} />
             </span>
             <div>
-              <p className="font-bold text-white">Your mentor</p>
-              <p className="text-xs text-white/70">Weekly call · 30 min</p>
+              <p className="font-mono text-[0.6rem] uppercase tracking-[0.14em] text-marigold">Physics · Video</p>
+              <p className="font-bold text-white">Laws of Motion</p>
+              <p className="text-xs text-white/70">Lesson 3 · Newton&apos;s second law</p>
             </div>
           </div>
-          <span className="absolute bottom-2 right-2 grid h-10 w-12 place-items-center rounded-lg border border-white/20 bg-[#0a1f1d] text-[0.6rem] font-bold text-white/80">You</span>
-          <span className="absolute right-2 top-2 flex gap-1">
-            <span className="grid h-6 w-6 place-items-center rounded-full bg-white/15">
-              <Mic className="h-3 w-3 text-white" />
-            </span>
-            <span className="grid h-6 w-6 place-items-center rounded-full bg-[#e5484d]">
-              <Video className="h-3 w-3 text-white" />
-            </span>
-          </span>
+          <div className="absolute inset-x-4 bottom-3 h-1 overflow-hidden rounded-full bg-white/15">
+            <motion.div className="h-full rounded-full bg-marigold" animate={{ width: lit(0) ? "68%" : "6%" }} transition={{ duration: 1.6, ease: EASE }} />
+          </div>
         </div>
         <div className="mt-3 grid gap-1.5">
           {[
-            [ClipboardCheck, "Test made for you · 25 Qs"],
-            [NotebookPen, "Notes on your weak topics"],
+            [Video, "Video lessons for every chapter"],
+            [NotebookPen, "Notes, PDFs, slides & flashcards"],
           ].map(([I, t], k) => {
             const Icon = I as typeof Check;
             return (
               <motion.p key={t as string} animate={{ opacity: lit(0) ? 1 : 0.4, x: lit(0) ? 0 : -6 }} transition={{ delay: lit(0) ? 0.4 + k * 0.25 : 0, duration: 0.5 }} className="flex items-center gap-2 rounded-xl bg-white/5 px-3 py-2 text-[0.78rem] font-semibold text-white">
                 <Icon className="h-4 w-4 text-marigold" /> {t as string}
-                <span className="ml-auto text-[0.62rem] text-on-dark-muted">sent</span>
+                <span className="ml-auto text-[0.62rem] text-[#7fe3d6]">ready</span>
               </motion.p>
             );
           })}

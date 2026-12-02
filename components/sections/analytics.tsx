@@ -43,7 +43,7 @@ export function Analytics() {
       <div className="wrap">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
-            <Kicker>05 · Analytics</Kicker>
+            <Kicker>06 · Analytics</Kicker>
             <h2 className="display mt-6 max-w-4xl text-[clamp(2.3rem,5vw,4.3rem)] text-ink">
               <Words text="Know exactly where you stand." hot={["exactly"]} tone="teal" />
             </h2>

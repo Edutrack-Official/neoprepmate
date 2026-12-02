@@ -4,7 +4,7 @@ import { Material } from "@/components/sections/material";
 import { Planning } from "@/components/sections/planning";
 import { Tests } from "@/components/sections/tests";
 import { Revision } from "@/components/sections/revision";
-import { Mentor } from "@/components/sections/mentor";
+import { MadeForYou } from "@/components/sections/made-for-you";
 import { Analytics } from "@/components/sections/analytics";
 import { Reels } from "@/components/sections/reels";
 import { Gamify } from "@/components/sections/gamify";
@@ -21,13 +21,13 @@ export default function Home() {
   return (
     <>
       <Hero />
-      {/* The five pillars, in order */}
+      {/* The six pillars, in order */}
       <Pillars />
       <Material />
       <Planning />
       <Tests />
       <Revision />
-      <Mentor />
+      <MadeForYou />
       <Analytics />
       <Reels />
       <Gamify />

@@ -68,7 +68,7 @@ export function Tests() {
       <div className="wrap relative">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
-            <Kicker dark>02 · Tests</Kicker>
+            <Kicker dark>03 · Tests</Kicker>
             <h2 className="display mt-6 max-w-4xl text-[clamp(2.4rem,5.4vw,4.6rem)]">
               <Words text="Feels like the real NEET. Because it's built like it." hot={["real", "NEET."]} />
             </h2>

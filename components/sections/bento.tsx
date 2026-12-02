@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { BookOpen, CalendarDays, Captions, FileText, Layers, PlayCircle } from "lucide-react";
+import { BookOpen, CalendarDays, Captions, FileText, Layers, PlayCircle, Presentation } from "lucide-react";
 import { EASE, Kicker, Reveal, Words } from "@/components/ui/reveal";
 import { cn } from "@/lib/utils";
 
@@ -86,13 +86,15 @@ export function Bento() {
           <Card className="md:col-span-4" delay={0.05}>
             <Label>Learn</Label>
             <h3 className="display mt-3 text-3xl text-ink">Every chapter, in order.</h3>
-            <p className="mt-3 text-ink-soft">Notes, PDFs, flashcards and hand-picked YouTube links, chapter by chapter.</p>
-            <div className="mt-5 grid grid-cols-2 gap-2 text-sm font-semibold">
+            <p className="mt-3 text-ink-soft">Video lessons, notes, PDFs, slides and flashcards, now ready for every chapter.</p>
+            <div className="mt-5 grid grid-cols-2 gap-2 text-sm font-semibold sm:grid-cols-3">
               {[
-                [PlayCircle, "YouTube links"],
+                [PlayCircle, "Video lessons"],
                 [FileText, "Notes & PDFs"],
+                [Presentation, "Slides"],
                 [Layers, "Flashcards"],
                 [Captions, "Practice questions"],
+                [BookOpen, "Chapter tests"],
               ].map(([I, t]) => {
                 const Icon = I as typeof PlayCircle;
                 return (
@@ -111,7 +113,7 @@ export function Bento() {
           {/* Mini cards */}
           {[
             { icon: BookOpen, t: "Past NEET papers", b: "Real papers, real timing." },
-            { icon: Layers, t: "Spaced flashcards", b: "Bookmarks and mistakes come back just before you forget." },
+            { icon: Layers, t: "Bookmarks", b: "Save any question with your own note and come back to it any time." },
             { icon: FileText, t: "Report a question", b: "A subject teacher reads every report. Keys get fixed." },
           ].map((m, k) => (
             <Card key={m.t} className="md:col-span-2" delay={k * 0.06}>

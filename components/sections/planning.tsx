@@ -73,7 +73,7 @@ export function Planning() {
       <div className="wrap">
         <div className="grid grid-cols-1 gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:items-center lg:gap-16">
           <div>
-            <Kicker>01 · Planning</Kicker>
+            <Kicker>02 · Planning</Kicker>
             <h2 className="display mt-6 text-[clamp(2.3rem,5vw,4.3rem)] text-ink">
               <Words text="A plan that knows your exam date." hot={["plan"]} tone="teal" />
             </h2>
@@ -87,7 +87,7 @@ export function Planning() {
                 {[
                   [CalendarCheck, "Week by week, Monday to Sunday", "Add chapters from any subject to a week and tick them off as you go."],
                   [ArrowRightLeft, "Nothing falls through the cracks", "Anything not finished by Sunday moves to the next week on its own."],
-                  [BookOpen, "Material ready for every chapter", "Notes, PDFs, flashcards, practice questions and YouTube links for each chapter you plan."],
+                  [BookOpen, "Material ready for every chapter", "Videos, notes, PDFs, slides, flashcards and practice questions for each chapter you plan."],
                   [Target, "Always know if you're on track", "Days left, chapters done and chapters a week you need — with a clear status."],
                 ].map(([I, t, b]) => {
                   const Icon = I as typeof Target;

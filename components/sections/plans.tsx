@@ -10,32 +10,46 @@ const PLANS = [
   {
     name: "Free",
     tag: "Start today",
-    blurb: "Everything you need to build the daily habit.",
+    blurb: "Build the daily habit, with nothing to pay.",
     cta: "Create free account",
     points: [
-      `${free.perDay} practice questions, every day`,
-      `First ${free.chaptersPerSubject} chapters of each subject, in full`,
+      "Today's 20 and unlimited practice, every day",
+      `First ${free.chaptersPerSubject} chapters of each subject in full: videos, notes, PDFs & flashcards`,
       `${free.ownTestsPerWeek} test of your own a week`,
       `${free.mocksPerMonth} full mock with rank a month`,
-      "All Reels, revision zones and flashcards",
-      "Full progress report, streaks & League",
+      "All Reels and revision zones",
       "Your NEET plan and weekly board",
+      "Full progress report, streaks & League",
+    ],
+  },
+  {
+    name: "Plus",
+    tag: "Every chapter",
+    blurb: "The whole syllabus, open. Study at your own pace.",
+    cta: "Get Plus",
+    points: [
+      "Everything in Free, plus:",
+      "Every chapter: all videos, notes, PDFs, slides & flashcards",
+      "Chapter tests for every chapter",
+      "Unlimited tests of your own, any length (5–180 Qs)",
+      "Weekly full mocks with your rank",
+      "Doubts answered step by step (limited)",
     ],
   },
   {
     name: "Pro",
-    tag: "Everything unlocked",
-    blurb: "Study on your own, with nothing locked.",
+    tag: "Recommended",
+    blurb: "Everything in Plus, and help made for you.",
     cta: "Go Pro",
-    points: ["Everything in Free, plus:", "Every chapter: all notes, PDFs, flashcards & links", "Unlimited practice and tests, any length (5–180 Qs)", "Weekly full mocks with rank", "Doubts answered, worked out step by step", "A teacher when the AI answer isn't enough"],
-  },
-  {
-    name: "Mentor + Pro",
-    tag: "Most support",
-    blurb: "Pro, plus a human mentor who calls every week.",
-    cta: "Get a mentor",
     featured: true,
-    points: ["Everything in Pro, plus:", "Your own human mentor", "Personalised tests, notes & material", "A 30-minute video call every week", "Weekly tasks and plan suggestions", "Replies within a day (urgent: 12 hours)", "Monthly test and a monthly report"],
+    points: [
+      "Everything in Plus, plus:",
+      "Notes made for you on the topics you find hard",
+      "Tests made for you on the chapters you pick",
+      "Doubts answered by an expert, step by step",
+      "An expert team that knows your weak spots",
+    ],
+    why: "Best for results: help aimed at your own weak chapters, not just more material.",
   },
 ];
 
@@ -47,10 +61,10 @@ export function Plans() {
         <div className="mx-auto max-w-3xl text-center">
           <Kicker className="justify-center">Plans</Kicker>
           <h2 className="display mt-6 text-[clamp(2.4rem,5.4vw,4.6rem)] text-ink">
-            <Words text="Free forever. Pro when you're ready." hot={["Free", "forever."]} tone="teal" />
+            <Words text="Start free. Grow into Plus or Pro." hot={["free.", "Pro."]} tone="teal" />
           </h2>
           <Reveal delay={0.1}>
-            <p className="mx-auto mt-5 max-w-xl text-lg text-ink-soft">The free plan stays free. Upgrade any time for every chapter, unlimited tests, doubts — and a mentor.</p>
+            <p className="mx-auto mt-5 max-w-xl text-lg text-ink-soft">Free stays free. Upgrade whenever you like: Plus opens every chapter and unlimited tests, and Pro adds notes, tests and doubt help made just for you.</p>
           </Reveal>
         </div>
 
@@ -89,6 +103,9 @@ export function Plans() {
                   </li>
                 ))}
               </ul>
+              {p.why && (
+                <p className="relative mt-6 rounded-2xl bg-white/[0.07] px-4 py-3 text-sm font-semibold text-marigold">{p.why}</p>
+              )}
               <a
                 href={i === 0 ? site.signUp : site.pricing}
                 className={cn(
@@ -103,7 +120,7 @@ export function Plans() {
         </div>
 
         <Reveal delay={0.1}>
-          <p className="mt-10 text-center text-sm text-ink-soft"><a href={site.pricing} className="font-bold text-teal underline-offset-4 hover:underline">See current prices →</a> · Prices include 18% GST. Website plans are paid once and never auto-renew · 7-day full refund · Free-plan limits as set today.</p>
+          <p className="mt-10 text-center text-sm text-ink-soft"><a href={site.pricing} className="font-bold text-teal underline-offset-4 hover:underline">See current prices →</a> · Prices include 18% GST · Website plans are paid once and never renew on their own · Full refund within 7 days.</p>
         </Reveal>
       </div>
     </section>

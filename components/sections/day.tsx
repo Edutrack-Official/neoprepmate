@@ -33,14 +33,14 @@ const STEPS = [
     time: "7:30 pm",
     tag: "Doubts",
     title: "Stuck? Snap it. Solved.",
-    body: "Type the question or add a photo and get a worked answer in seconds. Didn't help? One tap sends it to a teacher, who usually replies within a day.",
+    body: "Type the question or add a photo and get a worked answer in seconds. Didn't help? One tap sends it to an expert, who usually replies within a day.",
     screen: DoubtScreen,
   },
   {
     time: "9:00 pm",
     tag: "Revise",
     title: "Your mistakes come back. Until they don't.",
-    body: "Wrong answers go to the Oops zone and clear after you get them right on 3 different days. Slow or unsure ones go to the Blur zone. Flashcards return just before you'd forget.",
+    body: "Wrong answers go to the Oops zone and clear after you get them right on 3 different days. Slow or unsure ones go to the Blur zone. Watch the list shrink, day by day.",
     screen: ReviseScreen,
   },
   {

@@ -2,18 +2,18 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { BookOpenCheck, ClipboardCheck, FileText, Layers, ListChecks, NotebookPen } from "lucide-react";
-import { YoutubeIcon as Youtube } from "@/components/ui/icons";
+import { BookOpenCheck, CirclePlay, ClipboardCheck, FileText, Layers, NotebookPen, Presentation } from "lucide-react";
 import { EASE, Kicker, Reveal, Words } from "@/components/ui/reveal";
+import { free } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 const KINDS = [
-  { icon: NotebookPen, t: "Notes", b: "Clear chapter notes to read and revise" },
+  { icon: CirclePlay, t: "Video lessons", b: "Clear explanations you can watch, pause and rewatch" },
+  { icon: NotebookPen, t: "Notes", b: "Crisp chapter notes to read and revise" },
   { icon: FileText, t: "PDFs", b: "Reference material, page by page" },
-  { icon: Youtube, t: "YouTube links", b: "Hand-picked videos relevant to the chapter" },
+  { icon: Presentation, t: "Slides", b: "The key ideas of the chapter at a glance" },
   { icon: Layers, t: "Flashcards", b: "Key facts that come back before you forget" },
-  { icon: ListChecks, t: "Practice questions", b: "With an explanation for every answer" },
-  { icon: ClipboardCheck, t: "Chapter test", b: "Check you've got it before moving on" },
+  { icon: ClipboardCheck, t: "Practice & test", b: "Questions with explanations, then a chapter test" },
 ];
 
 const CHAPTERS = [
@@ -31,24 +31,24 @@ export function Material() {
   const ch = CHAPTERS[i];
 
   return (
-    <section id="material" className="relative bg-paper pb-24">
+    <section id="learn" className="relative bg-paper pb-24">
       <div className="wrap">
         <div className="relative overflow-hidden rounded-[2.5rem] border border-line bg-white p-6 shadow-[0_50px_100px_-60px_rgb(14_94_90/0.5)] sm:p-10 lg:p-14">
           <div aria-hidden className="dots-ink pointer-events-none absolute inset-0 opacity-50 [mask-image:radial-gradient(ellipse_at_85%_20%,black,transparent_60%)]" />
           <div className="relative grid grid-cols-1 gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <div>
-              <Kicker>Study material</Kicker>
+              <Kicker>01 · Learn</Kicker>
               <h2 className="display mt-6 text-[clamp(2.2rem,4.6vw,4rem)] text-ink">
-                <Words text="Material for every chapter. Ready when you are." hot={["every", "chapter."]} tone="teal" />
+                <Words text="Videos and material for every chapter. All ready for you." hot={["every", "chapter."]} tone="teal" />
               </h2>
               <Reveal delay={0.1}>
                 <p className="mt-6 max-w-lg text-lg leading-relaxed text-ink-soft">
-                  No hunting for notes or the right video. Every chapter of Physics, Chemistry and Biology comes with its own preparation material — so the moment a chapter is in your plan, everything you need to study it is right there.
+                  Every chapter of Physics, Chemistry and Biology now comes with its own video lessons and study material. No hunting for notes or the right video: the moment a chapter is in your plan, everything you need to master it is right there.
                 </p>
               </Reveal>
               <Reveal delay={0.2}>
                 <div className="mt-8 flex flex-wrap gap-2">
-                  {["Chapter by chapter", "In NEET syllabus order", "Fixed fast when you flag a problem"].map((t) => (
+                  {["Every chapter covered", "In NEET syllabus order", `First ${free.chaptersPerSubject} chapters of each subject free`].map((t) => (
                     <span key={t} className="inline-flex items-center gap-2 rounded-full bg-teal-tint px-4 py-2 text-sm font-bold text-teal">
                       <BookOpenCheck className="h-4 w-4" /> {t}
                     </span>

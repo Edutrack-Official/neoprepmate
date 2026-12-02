@@ -10,7 +10,7 @@ export const site = {
   by: "by NeoTechMate",
   tagline: "Prep made for you.",
   description:
-    "NeoPrepMate is a NEET preparation app for Class 11, Class 12 and repeaters: 20 minutes of practice a day, chapter-wise lessons and reels, practice that brings your mistakes back, NEET-style mock tests with rank, AI doubt help with a teacher behind it, a weekly plan and a human mentor.",
+    "NeoPrepMate is a NEET preparation app for Class 11, Class 12 and repeaters: video lessons and study material for every chapter, 20 minutes of practice a day, reels, revision that brings your mistakes back, NEET-style mock tests with rank, a weekly plan, and notes, tests and doubt help made for you.",
   url: "https://neoprepmate.onrender.com",
   app: "https://prep.neotechmate.in",
   signUp: "https://prep.neotechmate.in/sign-up",
@@ -29,17 +29,20 @@ export const site = {
 };
 
 export const nav = [
+  { id: "learn", label: "Learn" },
   { id: "planning", label: "Planning" },
   { id: "tests", label: "Tests" },
   { id: "revision", label: "Revision" },
-  { id: "mentoring", label: "Mentoring" },
-  { id: "analytics", label: "Analytics" },
+  { id: "made-for-you", label: "Made for you" },
   { id: "schools", label: "For schools" },
   { id: "plans", label: "Plans" },
 ];
 
-/** Free plan defaults (server fallbacks; the console can change them). */
-export const free = { perDay: 40, ownTestsPerWeek: 1, mocksPerMonth: 1, chaptersPerSubject: 2 };
+/**
+ * Free plan defaults (server fallbacks; the console can change them).
+ * Daily practice and revision are open to every student on every plan.
+ */
+export const free = { ownTestsPerWeek: 1, mocksPerMonth: 1, chaptersPerSubject: 2 };
 
 export const points = [
   { v: "+1", what: "for every answer" },
@@ -79,23 +82,27 @@ export const demoQuestions = [
 export const faqs = [
   {
     q: "Is NeoPrepMate really free to start?",
-    a: `Yes. The free plan gives you ${free.perDay} practice questions every day, the first ${free.chaptersPerSubject} chapters of each subject in full, ${free.ownTestsPerWeek} test of your own a week and ${free.mocksPerMonth} full mock with rank a month. It stays free. Pro opens every chapter, unlimited practice and tests, and doubt help.`,
+    a: `Yes, and it stays free. Free gives you Today's 20 and unlimited practice every day, the first ${free.chaptersPerSubject} chapters of each subject in full (videos, notes, PDFs and flashcards), ${free.ownTestsPerWeek} test of your own a week and ${free.mocksPerMonth} full mock with rank a month. Revision, Reels, your NEET plan and your progress report are all included.`,
+  },
+  {
+    q: "Is there study material and video for every chapter?",
+    a: `Yes. Every chapter of Physics, Chemistry and Biology now has its own video lessons and study material: notes, PDFs, slides, flashcards, practice questions and a chapter test. Free opens the first ${free.chaptersPerSubject} chapters of each subject in full. Plus and Pro open every chapter.`,
+  },
+  {
+    q: "What's the difference between Plus and Pro?",
+    a: "Plus opens every chapter with its chapter tests, unlimited tests of your own, weekly full mocks with rank and a limited number of doubts. Pro adds help made for you: notes made on the topics you find hard, tests made on the chapters you pick, and an expert who answers your doubts step by step. If you want help aimed at your own weak spots, pick Pro.",
+  },
+  {
+    q: "How does \"Made for you\" work?",
+    a: "On Pro, you ask in one short form: pick a subject and chapter, add a topic or what confuses you, and send. For a test, pick the chapters, the number of questions (5 to 180) and the difficulty. Our expert team makes it and you're told when it's ready. Notes go into Personalised notes in Learn, and tests go into Personalised tests in Tests.",
+  },
+  {
+    q: "How does doubt help work?",
+    a: "Type the question or add a photo and you get a worked, step-by-step answer in seconds. If it doesn't help, tap \"Ask an expert\" and an expert answers, usually within a day.",
   },
   {
     q: "Which classes and subjects does it cover?",
     a: "NEET Physics, Chemistry and Biology (Botany and Zoology), for Class 11, Class 12 and repeaters. Content follows the NEET year you choose.",
-  },
-  {
-    q: "Do I get study material for each chapter?",
-    a: "Yes. Every chapter comes with its own preparation material — notes, PDFs, flashcards, practice questions with explanations, hand-picked YouTube links and a chapter test. Free opens the first 2 chapters of each subject in full; Pro opens every chapter.",
-  },
-  {
-    q: "Is the mentor a real person?",
-    a: "Yes. On Mentor + Pro, a human mentor is matched to you on language and subjects. They plan your week, send you personalised tests, notes and material, call you for 30 minutes every week, and reply within a day (within 12 hours when a test is close)."
-  },
-  {
-    q: "How does doubt help work?",
-    a: "Type the question or add a photo and you get a worked, step-by-step answer in seconds. If it doesn't help, tap \"Ask a teacher\" and a teacher answers, usually within a day. Doubts come with Pro.",
   },
   {
     q: "Our school or coaching centre wants to use it. How?",
@@ -103,10 +110,10 @@ export const faqs = [
   },
   {
     q: "What if I pay and change my mind?",
-    a: "Website plans are paid once and never auto-renew. You can ask for a full refund within 7 days, no questions asked.",
+    a: "Plans bought on the website are paid once and never renew on their own. Ask within 7 days of paying and we refund the full amount, no questions asked.",
   },
   {
     q: "Where can I use it?",
-    a: "On the web, in any browser — on a computer, tablet or phone. Nothing to install."
+    a: "On the web, in any browser, on a computer, tablet or phone. There is nothing to install. NeoPrepMate is also on Android, from the Play Store.",
   },
 ];
